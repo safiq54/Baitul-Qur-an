@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artikel Seputar Al-Qur'an dan Ilmu Islam - Baitul Qur'an</title>
+<meta name="description" content="Kumpulan artikel seputar belajar membaca Al-Qur'an, tahsin, tahfidz, dan ilmu agama Islam dari Baitul Qur'an.">
+<link rel="canonical" href="https://baitulquranonline.netlify.app/artikel.html">
+<link rel="icon" type="image/png" href="logo-baitul-quran.png">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Artikel Seputar Al-Qur'an dan Ilmu Islam - Baitul Qur'an">
+<meta property="og:description" content="Kumpulan artikel seputar belajar membaca Al-Qur'an, tahsin, tahfidz, dan ilmu agama Islam.">
+<meta property="og:image" content="https://baitulquranonline.netlify.app/logo-baitul-quran.png">
+<meta property="og:url" content="https://baitulquranonline.netlify.app/artikel.html">
+<style>
+  :root{
+    --navy-900:#050c1f;
+    --navy-800:#0a1630;
+    --navy-700:#0f1f42;
+    --navy-600:#152a56;
+    --blue-accent:#2f6fed;
+    --blue-light:#5b9bff;
+    --gold:#d4af37;
+    --text-light:#eaf0ff;
+    --text-muted:#a9b8d9;
+    --white:#ffffff;
+    --radius:16px;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+
+  body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:var(--navy-900);
+    color:var(--text-light);
+    line-height:1.6;
+  }
+
+  a{text-decoration:none;color:inherit;}
+  img{max-width:100%;display:block;}
+
+  .container{
+    width:100%;
+    max-width:720px;
+    margin:0 auto;
+    padding:0 20px;
+  }
+
+  /* NAVBAR */
+  .navbar{
+    position:sticky;
+    top:0;
+    z-index:999;
+    background:rgba(5,12,31,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid rgba(255,255,255,0.08);
+  }
+  .navbar-inner{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:14px 20px;
+    max-width:720px;
+    margin:0 auto;
+  }
+  .logo{
+    font-size:18px;
+    font-weight:800;
+    color:var(--white);
+    display:flex;
+    align-items:center;
+    gap:8px;
+  }
+  .logo-icon{
+    width:36px;
+    height:36px;
+    border-radius:50%;
+    background:var(--white);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+    flex-shrink:0;
+  }
+  .logo-icon img{width:100%;height:100%;object-fit:cover;}
+  .nav-cta{
+    background:var(--blue-accent);
+    color:var(--white);
+    padding:9px 16px;
+    border-radius:10px;
+    font-size:13px;
+    font-weight:700;
+    white-space:nowrap;
+  }
+
+  /* HEADER HALAMAN */
+  .page-header{
+    padding:48px 0 32px;
+    text-align:center;
+    background:radial-gradient(circle at 50% 0%, rgba(47,111,237,0.2), transparent 60%);
+  }
+  .page-header .eyebrow{
+    color:var(--blue-light);
+    font-size:13px;
+    font-weight:800;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    margin-bottom:10px;
+  }
+  .page-header h1{
+    font-size:28px;
+    color:var(--white);
+    margin-bottom:12px;
+  }
+  .page-header p{
+    font-size:15px;
+    color:var(--text-muted);
+  }
+
+  /* DAFTAR ARTIKEL */
+  .article-list{
+    padding:16px 0 60px;
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+  }
+  .article-card{
+    background:var(--navy-700);
+    border:1px solid rgba(255,255,255,0.06);
+    border-radius:var(--radius);
+    padding:20px;
+    display:block;
+    transition:border-color 0.2s ease;
+  }
+  .article-card:hover{
+    border-color:rgba(91,155,255,0.4);
+  }
+  .article-tag{
+    display:inline-block;
+    background:rgba(212,175,55,0.15);
+    color:var(--gold);
+    border:1px solid rgba(212,175,55,0.35);
+    padding:4px 10px;
+    border-radius:20px;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:0.3px;
+    margin-bottom:10px;
+  }
+  .article-card h2{
+    font-size:18px;
+    color:var(--white);
+    margin-bottom:8px;
+    line-height:1.4;
+  }
+  .article-card p{
+    font-size:14px;
+    color:var(--text-muted);
+    margin-bottom:10px;
+  }
+  .article-meta{
+    font-size:12.5px;
+    color:var(--blue-light);
+    font-weight:600;
+  }
+
+  /* FOOTER */
+  footer{
+    text-align:center;
+    padding:28px 20px;
+    font-size:12.5px;
+    color:var(--text-muted);
+    border-top:1px solid rgba(255,255,255,0.06);
+  }
+
+  @media(min-width:640px){
+    .page-header h1{font-size:34px;}
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-icon"><img src="logo-baitul-quran.png" alt="Baitul Qur'an - Logo Kursus Belajar Al-Qur'an Online"></span>
+      Baitul Qur'an
+    </a>
+    <a href="index.html#daftar" class="nav-cta">Daftar</a>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="container">
+    <p class="eyebrow">Artikel Baitul Qur'an</p>
+    <h1>Belajar dan Menambah Wawasan</h1>
+    <p>Kumpulan tulisan seputar Al-Qur'an, tahsin, tahfidz, dan ilmu agama Islam.</p>
+  </div>
+</header>
+
+<section class="article-list">
+  <div class="container">
+
+    <a href="artikel-1.html" class="article-card">
+      <span class="article-tag">Motivasi</span>
+      <h2>Keutamaan Belajar Membaca Al-Qur'an</h2>
+      <p>Mengenal beberapa keutamaan mempelajari dan membaca Al-Qur'an yang bisa menjadi motivasi untuk memulai atau melanjutkan belajar.</p>
+      <span class="article-meta">Baca selengkapnya &rarr;</span>
+    </a>
+
+    <!-- 
+      TEMPLATE ARTIKEL BARU:
+      Salin blok <a class="article-card"> di atas, ganti:
+      - href ke file artikel baru (misal artikel-2.html)
+      - isi article-tag, h2, dan p sesuai artikel baru
+    -->
+
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Baitul Qur'an. Belajar Al-Qur'an dan Ilmu Agama Islam, kapan saja, di mana saja.
+</footer>
+
+</body>
+</html>

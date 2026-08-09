@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://baitulquranonline.netlify.app/sitemap.xml

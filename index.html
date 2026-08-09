@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baitul Qur'an - Kursus Belajar Al-Qur'an Online, Infaq Seikhlasnya</title>
+<meta name="description" content="Belajar membaca Al-Qur'an, tahsin, tahfidz, dan ilmu agama Islam secara online via Zoom/Google Meet. Cocok untuk anak, remaja, mahasiswa, hingga lansia. Infaq seikhlasnya, tanpa biaya tetap.">
+<meta name="keywords" content="belajar al-quran online, kursus tahsin online, kelas tahfidz online, les mengaji online, belajar iqra untuk pemula, kursus mengaji online gratis, belajar ilmu agama islam online">
+<link rel="canonical" href="https://baitulquranonline.netlify.app/">
+<link rel="icon" type="image/png" href="logo-baitul-quran.png">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Baitul Qur'an - Kursus Belajar Al-Qur'an Online, Infaq Seikhlasnya">
+<meta property="og:description" content="Belajar membaca Al-Qur'an, tahsin, tahfidz, dan ilmu agama Islam secara online via Zoom/Google Meet. Infaq seikhlasnya, tanpa biaya tetap.">
+<meta property="og:image" content="https://baitulquranonline.netlify.app/logo-baitul-quran.png">
+<meta property="og:url" content="https://baitulquranonline.netlify.app/">
+<meta property="og:site_name" content="Baitul Qur'an">
+<meta property="og:locale" content="id_ID">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Baitul Qur'an - Kursus Belajar Al-Qur'an Online, Infaq Seikhlasnya">
+<meta name="twitter:description" content="Belajar membaca Al-Qur'an, tahsin, tahfidz, dan ilmu agama Islam secara online via Zoom/Google Meet. Infaq seikhlasnya.">
+<meta name="twitter:image" content="https://baitulquranonline.netlify.app/logo-baitul-quran.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "Baitul Qur'an",
+  "description": "Lembaga kursus belajar Al-Qur'an, tahsin, tahfidz, dan ilmu agama Islam secara online melalui Zoom/Google Meet dengan sistem infaq seikhlasnya.",
+  "url": "https://baitulquranonline.netlify.app/",
+  "logo": "https://baitulquranonline.netlify.app/logo-baitul-quran.png",
+  "areaServed": "ID",
+  "availableLanguage": "Indonesian",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Program Belajar Baitul Qur'an",
+    "itemListElement": [
+      {
+        "@type": "Course",
+        "name": "Kelas Belajar Iqra",
+        "description": "Kelas belajar membaca huruf Al-Qur'an dari dasar untuk pemula."
+      },
+      {
+        "@type": "Course",
+        "name": "Kelas Tahsin",
+        "description": "Kelas memperbaiki bacaan Al-Qur'an sesuai kaidah tajwid."
+      },
+      {
+        "@type": "Course",
+        "name": "Kelas Tahfidz",
+        "description": "Kelas menghafal Al-Qur'an dengan bimbingan terarah."
+      },
+      {
+        "@type": "Course",
+        "name": "Kelas Ilmu Agama Islam",
+        "description": "Kelas mempelajari dasar-dasar ilmu agama Islam."
+      }
+    ]
+  }
+}
+</script>
+
+<style>
+  :root{
+    --navy-900:#050c1f;
+    --navy-800:#0a1630;
+    --navy-700:#0f1f42;
+    --navy-600:#152a56;
+    --blue-accent:#2f6fed;
+    --blue-light:#5b9bff;
+    --gold:#d4af37;
+    --text-light:#eaf0ff;
+    --text-muted:#a9b8d9;
+    --white:#ffffff;
+    --radius:16px;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+
+  html{scroll-behavior:smooth;}
+
+  body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:var(--navy-900);
+    color:var(--text-light);
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+
+  h1,h2,h3{
+    line-height:1.3;
+    font-weight:700;
+  }
+
+  a{text-decoration:none;color:inherit;}
+
+  img{max-width:100%;display:block;}
+
+  .container{
+    width:100%;
+    max-width:720px;
+    margin:0 auto;
+    padding:0 20px;
+  }
+
+  section{
+    padding:56px 0;
+  }
+
+  /* ===== NAVBAR ===== */
+  .navbar{
+    position:sticky;
+    top:0;
+    z-index:999;
+    background:rgba(5,12,31,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid rgba(255,255,255,0.08);
+  }
+  .navbar-inner{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:14px 20px;
+    max-width:720px;
+    margin:0 auto;
+  }
+  .logo{
+    font-size:18px;
+    font-weight:800;
+    color:var(--white);
+    display:flex;
+    align-items:center;
+    gap:8px;
+  }
+  .logo-icon{
+    width:36px;
+    height:36px;
+    border-radius:50%;
+    background:var(--white);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+    flex-shrink:0;
+  }
+  .logo-icon img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+  }
+  .nav-cta{
+    background:var(--blue-accent);
+    color:var(--white);
+    padding:9px 16px;
+    border-radius:10px;
+    font-size:13px;
+    font-weight:700;
+    white-space:nowrap;
+  }
+
+  /* ===== HERO ===== */
+  .hero{
+    padding-top:48px;
+    text-align:center;
+    background:
+      radial-gradient(circle at 50% 0%, rgba(47,111,237,0.25), transparent 60%),
+      linear-gradient(180deg, var(--navy-900), var(--navy-800));
+  }
+  .badge{
+    display:inline-block;
+    background:rgba(212,175,55,0.15);
+    color:var(--gold);
+    border:1px solid rgba(212,175,55,0.4);
+    padding:6px 14px;
+    border-radius:30px;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:0.3px;
+    margin-bottom:20px;
+  }
+  .hero h1{
+    font-size:30px;
+    color:var(--white);
+    margin-bottom:16px;
+  }
+  .hero p{
+    font-size:16px;
+    color:var(--text-muted);
+    margin-bottom:28px;
+  }
+  .btn{
+    display:block;
+    width:100%;
+    padding:18px 20px;
+    border-radius:14px;
+    font-size:17px;
+    font-weight:800;
+    text-align:center;
+    border:none;
+    cursor:pointer;
+    transition:transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .btn-primary{
+    background:linear-gradient(135deg,#25D366,#1fb955);
+    color:var(--white);
+    box-shadow:0 8px 24px rgba(37,211,102,0.35);
+  }
+  .btn-primary:active{transform:scale(0.98);}
+  .btn-outline{
+    background:transparent;
+    border:1.5px solid var(--blue-light);
+    color:var(--blue-light);
+  }
+  .hero-note{
+    margin-top:14px;
+    font-size:13px;
+    color:var(--text-muted);
+  }
+
+  /* section heading */
+  .eyebrow{
+    color:var(--blue-light);
+    font-size:13px;
+    font-weight:800;
+    letter-spacing:1px;
+    text-transform:uppercase;
+    margin-bottom:10px;
+    text-align:center;
+  }
+  .section-title{
+    font-size:24px;
+    color:var(--white);
+    text-align:center;
+    margin-bottom:14px;
+  }
+  .section-sub{
+    font-size:15px;
+    color:var(--text-muted);
+    text-align:center;
+    margin-bottom:32px;
+  }
+
+  /* ===== MASALAH ===== */
+  .problem-list{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+  .problem-item{
+    background:var(--navy-700);
+    border-radius:var(--radius);
+    padding:18px;
+    display:flex;
+    gap:14px;
+    align-items:flex-start;
+    border:1px solid rgba(255,255,255,0.06);
+  }
+  .problem-icon{
+    font-size:22px;
+    flex-shrink:0;
+  }
+  .problem-item h3{
+    font-size:15px;
+    color:var(--white);
+    margin-bottom:4px;
+  }
+  .problem-item p{
+    font-size:14px;
+    color:var(--text-muted);
+  }
+
+  /* ===== SOLUSI ===== */
+  .solution-box{
+    background:linear-gradient(135deg, var(--navy-700), var(--navy-600));
+    border-radius:20px;
+    padding:26px 22px;
+    text-align:center;
+    border:1px solid rgba(91,155,255,0.25);
+  }
+  .solution-box h2{
+    font-size:22px;
+    color:var(--white);
+    margin-bottom:12px;
+  }
+  .solution-box p{
+    font-size:15px;
+    color:var(--text-muted);
+  }
+
+  /* ===== MANFAAT / KELAS ===== */
+  .class-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:16px;
+  }
+  .class-card{
+    background:var(--navy-700);
+    border-radius:var(--radius);
+    padding:20px;
+    border:1px solid rgba(255,255,255,0.06);
+    position:relative;
+    overflow:hidden;
+  }
+  .class-card::before{
+    content:"";
+    position:absolute;
+    top:0;left:0;
+    width:4px;
+    height:100%;
+    background:linear-gradient(180deg,var(--blue-accent),var(--gold));
+  }
+  .class-num{
+    font-size:12px;
+    font-weight:800;
+    color:var(--gold);
+    letter-spacing:1px;
+    margin-bottom:6px;
+  }
+  .class-card h3{
+    font-size:17px;
+    color:var(--white);
+    margin-bottom:6px;
+  }
+  .class-card p{
+    font-size:14px;
+    color:var(--text-muted);
+  }
+
+  /* ===== CARA KERJA ===== */
+  .steps{
+    display:flex;
+    flex-direction:column;
+    gap:0;
+  }
+  .step{
+    display:flex;
+    gap:16px;
+    padding-bottom:26px;
+    position:relative;
+  }
+  .step:not(:last-child)::before{
+    content:"";
+    position:absolute;
+    left:19px;
+    top:40px;
+    bottom:0;
+    width:2px;
+    background:rgba(91,155,255,0.25);
+  }
+  .step-num{
+    flex-shrink:0;
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    background:var(--blue-accent);
+    color:var(--white);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:800;
+    font-size:15px;
+  }
+  .step-content h3{
+    font-size:16px;
+    color:var(--white);
+    margin-bottom:4px;
+  }
+  .step-content p{
+    font-size:14px;
+    color:var(--text-muted);
+  }
+
+  /* ===== PEMATERI ===== */
+  .teacher-box{
+    background:var(--navy-700);
+    border-radius:var(--radius);
+    padding:22px;
+    border:1px solid rgba(255,255,255,0.06);
+  }
+  .teacher-list{
+    list-style:none;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+  }
+  .teacher-list li{
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+    font-size:14.5px;
+    color:var(--text-muted);
+  }
+  .check{
+    color:var(--gold);
+    font-weight:800;
+    flex-shrink:0;
+  }
+
+  /* ===== TARGET MARKET ===== */
+  .tag-cloud{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    justify-content:center;
+  }
+  .tag{
+    background:var(--navy-700);
+    border:1px solid rgba(91,155,255,0.3);
+    color:var(--text-light);
+    padding:8px 14px;
+    border-radius:30px;
+    font-size:13px;
+    font-weight:600;
+  }
+
+  /* ===== PENAWARAN / HARGA ===== */
+  .pricing-grid{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+  }
+  .price-card{
+    background:var(--navy-700);
+    border-radius:20px;
+    padding:26px 22px;
+    border:1.5px solid rgba(255,255,255,0.08);
+    text-align:center;
+  }
+  .price-card.featured{
+    border-color:var(--gold);
+    background:linear-gradient(160deg, var(--navy-700), var(--navy-600));
+    position:relative;
+  }
+  .featured-badge{
+    position:absolute;
+    top:-12px;
+    left:50%;
+    transform:translateX(-50%);
+    background:var(--gold);
+    color:var(--navy-900);
+    font-size:11px;
+    font-weight:800;
+    padding:5px 14px;
+    border-radius:20px;
+    letter-spacing:0.5px;
+  }
+  .price-card h3{
+    font-size:16px;
+    color:var(--text-muted);
+    text-transform:uppercase;
+    letter-spacing:1px;
+    margin-bottom:10px;
+  }
+  .price-amount{
+    font-size:32px;
+    font-weight:800;
+    color:var(--white);
+    margin-bottom:4px;
+  }
+  .price-amount span{
+    font-size:14px;
+    font-weight:500;
+    color:var(--text-muted);
+  }
+  .price-meet{
+    font-size:13px;
+    color:var(--blue-light);
+    font-weight:700;
+    margin-bottom:20px;
+  }
+  .price-card .btn{
+    margin-top:6px;
+  }
+
+  /* ===== FAQ ===== */
+  .faq-item{
+    background:var(--navy-700);
+    border-radius:14px;
+    margin-bottom:12px;
+    border:1px solid rgba(255,255,255,0.06);
+    overflow:hidden;
+  }
+  .faq-question{
+    width:100%;
+    background:transparent;
+    border:none;
+    color:var(--white);
+    font-size:15px;
+    font-weight:700;
+    text-align:left;
+    padding:18px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    cursor:pointer;
+    gap:12px;
+  }
+  .faq-icon{
+    flex-shrink:0;
+    font-size:20px;
+    color:var(--blue-light);
+    transition:transform 0.25s ease;
+  }
+  .faq-item.active .faq-icon{
+    transform:rotate(45deg);
+  }
+  .faq-answer{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height 0.3s ease;
+  }
+  .faq-answer-inner{
+    padding:0 18px 18px;
+    font-size:14px;
+    color:var(--text-muted);
+  }
+
+  /* ===== CTA FINAL ===== */
+  .final-cta{
+    text-align:center;
+    background:linear-gradient(160deg, var(--navy-800), var(--navy-900));
+    border-top:1px solid rgba(255,255,255,0.06);
+  }
+  .final-cta h2{
+    font-size:24px;
+    color:var(--white);
+    margin-bottom:12px;
+  }
+  .final-cta p{
+    font-size:15px;
+    color:var(--text-muted);
+    margin-bottom:24px;
+  }
+
+  /* ===== FLOATING WA BUTTON ===== */
+  .float-wa{
+    position:fixed;
+    bottom:18px;
+    right:18px;
+    z-index:998;
+    background:#25D366;
+    color:#fff;
+    width:58px;
+    height:58px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:26px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.4);
+    animation:pulse 2.2s infinite;
+  }
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(37,211,102,0.5);}
+    70%{box-shadow:0 0 0 12px rgba(37,211,102,0);}
+    100%{box-shadow:0 0 0 0 rgba(37,211,102,0);}
+  }
+
+  /* ===== FOOTER ===== */
+  footer{
+    text-align:center;
+    padding:28px 20px 100px;
+    font-size:12.5px;
+    color:var(--text-muted);
+    border-top:1px solid rgba(255,255,255,0.06);
+  }
+
+  @media(min-width:640px){
+    .hero h1{font-size:38px;}
+    .btn{width:auto;display:inline-block;padding:18px 40px;}
+    .hero-buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+    .class-grid{grid-template-columns:1fr 1fr;}
+    .pricing-grid{flex-direction:row;}
+    .price-card{flex:1;}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="navbar-inner">
+    <div class="logo">
+      <span class="logo-icon"><img src="logo-baitul-quran.png" alt="Baitul Qur'an - Logo Kursus Belajar Al-Qur'an Online"></span>
+      Baitul Qur'an
+    </div>
+    <div style="display:flex;align-items:center;gap:14px;">
+      <a href="artikel.html" style="font-size:13px;font-weight:700;color:var(--text-light);">Artikel</a>
+      <a href="#daftar" class="nav-cta">Daftar</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="container">
+    <span class="badge">🤲 Infaq Seikhlasnya, Tanpa Biaya Tetap</span>
+    <h1>Belajar Al-Qur'an dan Ilmu Agama Islam, Tanpa Harus Keluar Rumah</h1>
+    <p>Kelas Iqra, Tahsin, Tahfidz, dan Ilmu Agama Islam untuk semua usia. Biaya belajar sepenuhnya infaq seikhlasnya, supaya tidak ada yang terhalang biaya untuk belajar Al-Qur'an.</p>
+    <div class="hero-buttons">
+      <a href="#daftar" class="btn btn-primary">Daftar Sekarang via WhatsApp</a>
+      <a href="#kelas" class="btn btn-outline">Lihat Program Kelas</a>
+    </div>
+    <p class="hero-note">Sudah dipercaya untuk belajar dari anak-anak hingga lansia</p>
+  </div>
+</header>
+
+<!-- MASALAH -->
+<section id="masalah">
+  <div class="container">
+    <p class="eyebrow">Masalah Umum</p>
+    <h2 class="section-title">Ingin Belajar, Tapi Selalu Terhalang</h2>
+    <p class="section-sub">Banyak orang punya niat baik untuk belajar Al-Qur'an, namun terkendala hal berikut.</p>
+    <div class="problem-list">
+      <div class="problem-item">
+        <span class="problem-icon">⏰</span>
+        <div>
+          <h3>Waktu yang Terbatas</h3>
+          <p>Kesibukan kerja, kuliah, atau mengurus rumah tangga membuat sulit mencari waktu belajar tatap muka.</p>
+        </div>
+      </div>
+      <div class="problem-item">
+        <span class="problem-icon">📍</span>
+        <div>
+          <h3>Jarak dan Lokasi</h3>
+          <p>Tidak semua tempat memiliki guru atau lembaga belajar Al-Qur'an yang mudah dijangkau.</p>
+        </div>
+      </div>
+      <div class="problem-item">
+        <span class="problem-icon">😔</span>
+        <div>
+          <h3>Belum Percaya Diri</h3>
+          <p>Merasa sudah dewasa namun belum lancar membaca Al-Qur'an, sehingga malu untuk belajar dari awal.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUSI -->
+<section id="solusi">
+  <div class="container">
+    <div class="solution-box">
+      <h2>Solusinya: Belajar Online, Fleksibel, dari Mana Saja</h2>
+      <p>Baitul Qur'an menghadirkan kelas belajar Al-Qur'an dan ilmu agama Islam melalui Zoom/Google Meet, agar siapa pun bisa belajar sesuai waktu dan kondisi masing-masing — seperti belajar di rumah sendiri.</p>
+    </div>
+  </div>
+</section>
+
+<!-- KELAS / MANFAAT -->
+<section id="kelas">
+  <div class="container">
+    <p class="eyebrow">Program Kami</p>
+    <h2 class="section-title">Pilih Kelas Sesuai Kebutuhan</h2>
+    <p class="section-sub">Empat program belajar yang disesuaikan dengan tingkat kemampuan Anda.</p>
+    <div class="class-grid">
+      <div class="class-card">
+        <div class="class-num">KELAS 01</div>
+        <h3>Belajar Iqra</h3>
+        <p>Untuk pemula yang ingin belajar mengenal dan membaca huruf Al-Qur'an dari dasar.</p>
+      </div>
+      <div class="class-card">
+        <div class="class-num">KELAS 02</div>
+        <h3>Tahsin</h3>
+        <p>Memperbaiki dan memperindah bacaan Al-Qur'an sesuai kaidah tajwid yang benar.</p>
+      </div>
+      <div class="class-card">
+        <div class="class-num">KELAS 03</div>
+        <h3>Tahfidz</h3>
+        <p>Program menghafal Al-Qur'an dengan bimbingan dan metode yang terarah.</p>
+      </div>
+      <div class="class-card">
+        <div class="class-num">KELAS 04</div>
+        <h3>Ilmu Agama Islam</h3>
+        <p>Mempelajari dasar-dasar ilmu agama Islam untuk kehidupan sehari-hari.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CARA KERJA -->
+<section id="cara-kerja">
+  <div class="container">
+    <p class="eyebrow">Cara Kerja</p>
+    <h2 class="section-title">Mulai Belajar dalam 3 Langkah</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-content">
+          <h3>Daftar via WhatsApp</h3>
+          <p>Klik tombol daftar, sampaikan program kelas yang diminati kepada admin kami.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-content">
+          <h3>Pilih Jadwal & Paket</h3>
+          <p>Admin akan membantu menentukan jadwal belajar dan paket yang sesuai kebutuhan Anda.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-content">
+          <h3>Belajar via Zoom/Google Meet</h3>
+          <p>Ikuti kelas bersama guru pembimbing sesuai jadwal yang telah disepakati.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BUKTI / PEMATERI -->
+<section id="pemateri">
+  <div class="container">
+    <p class="eyebrow">Bukti Kualitas</p>
+    <h2 class="section-title">Dibimbing Guru yang Kompeten</h2>
+    <div class="teacher-box">
+      <ul class="teacher-list">
+        <li><span class="check">✓</span> Lulusan pesantren</li>
+        <li><span class="check">✓</span> Hafidz/Hafidzah 30 juz</li>
+        <li><span class="check">✓</span> Bersanad (opsional)</li>
+        <li><span class="check">✓</span> Berpengalaman mengajar lebih dari 5 tahun</li>
+        <li><span class="check">✓</span> Ramah terhadap anak maupun dewasa</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TARGET MARKET -->
+<section id="target">
+  <div class="container">
+    <p class="eyebrow">Untuk Siapa</p>
+    <h2 class="section-title">Cocok untuk Semua Kalangan</h2>
+    <div class="tag-cloud">
+      <span class="tag">Anak usia 6+</span>
+      <span class="tag">Remaja</span>
+      <span class="tag">Mahasiswa</span>
+      <span class="tag">Karyawan</span>
+      <span class="tag">ASN</span>
+      <span class="tag">Guru</span>
+      <span class="tag">Pengusaha</span>
+      <span class="tag">Ibu Rumah Tangga</span>
+      <span class="tag">Orang Tua</span>
+      <span class="tag">Lansia</span>
+    </div>
+  </div>
+</section>
+
+<!-- PENAWARAN / INFAQ SEIKHLASNYA -->
+<section id="harga">
+  <div class="container">
+    <p class="eyebrow">Penawaran</p>
+    <h2 class="section-title">Belajar dengan Infaq Seikhlasnya</h2>
+    <p class="section-sub">Tidak ada biaya tetap. Anda memberi infaq sesuai kemampuan dan keikhlasan, agar semua orang punya kesempatan belajar Al-Qur'an.</p>
+    <div class="solution-box" style="margin-bottom:20px;">
+      <h2 style="font-size:20px;">🤲 Rp0 — Sesuai Kemampuan Anda</h2>
+      <p>Sebagai gambaran, sebagian peserta memberi infaq di kisaran <strong style="color:var(--white);">Rp0 – Rp200.000/bulan</strong>. Namun ini hanya referensi — Anda tetap bebas memberi berapa pun, termasuk belajar tanpa biaya sama sekali jika sedang tidak mampu.</p>
+    </div>
+    <div class="problem-list">
+      <div class="problem-item">
+        <span class="problem-icon">🕊️</span>
+        <div>
+          <h3>Tidak Ada Paksaan Nominal</h3>
+          <p>Berapa pun infaq Anda, kelas tetap berjalan sama. Tidak ada kelas "murah" atau "mahal" — semua peserta mendapat bimbingan yang sama.</p>
+        </div>
+      </div>
+      <div class="problem-item">
+        <span class="problem-icon">🤝</span>
+        <div>
+          <h3>Infaq Menutup Operasional</h3>
+          <p>Infaq yang terkumpul digunakan untuk mendukung kegiatan belajar mengajar, termasuk apresiasi bagi para pengajar.</p>
+        </div>
+      </div>
+      <div class="problem-item">
+        <span class="problem-icon">📿</span>
+        <div>
+          <h3>Kapan Saja Bisa Menyesuaikan</h3>
+          <p>Jika kondisi keuangan berubah, jumlah infaq bisa disesuaikan bulan berikutnya. Cukup sampaikan kepada admin.</p>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:28px;">
+      <a href="#daftar" class="btn btn-primary">Daftar & Mulai Belajar</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <p class="eyebrow">Pertanyaan Umum</p>
+    <h2 class="section-title">FAQ</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Apakah belajar dilakukan secara online sepenuhnya?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">Ya, seluruh kelas dilaksanakan secara online melalui Zoom atau Google Meet sehingga Anda bisa belajar dari rumah.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Apakah program ini cocok untuk pemula yang belum bisa membaca Al-Qur'an sama sekali?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">Cocok. Tersedia Kelas Belajar Iqra yang dirancang khusus untuk pemula dari dasar.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Berapa lama durasi setiap pertemuan?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">Durasi pertemuan akan disepakati bersama guru pembimbing menyesuaikan program dan jadwal yang dipilih.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Bagaimana cara mendaftar?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">Klik tombol "Daftar Sekarang via WhatsApp" pada halaman ini, lalu sampaikan program dan paket yang Anda minati kepada admin kami.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Apa maksud "infaq seikhlasnya"? Apakah benar-benar tanpa biaya?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">Tidak ada biaya tetap yang diwajibkan. Anda memberi infaq sesuai kemampuan dan keikhlasan, bahkan boleh Rp0 jika sedang tidak mampu. Kualitas bimbingan tetap sama untuk semua peserta.</div>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Bagaimana cara memberikan infaq?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">Admin akan menyampaikan informasi rekening/metode infaq setelah Anda mendaftar via WhatsApp. Infaq bisa diberikan kapan saja sesuai kemampuan Anda.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final-cta" id="daftar">
+  <div class="container">
+    <h2>Mulai Perjalanan Belajar Al-Qur'an Anda Hari Ini</h2>
+    <p>Hubungi admin kami sekarang melalui WhatsApp untuk mendaftar. Tidak perlu khawatir biaya — infaq sesuai kemampuan Anda.</p>
+    <a href="https://wa.me/6283190342569?text=Assalamualaikum%2C%20saya%20ingin%20mendaftar%20di%20Baitul%20Qur'an%20(infaq%20seikhlasnya)" class="btn btn-primary" target="_blank" rel="noopener">Daftar Sekarang via WhatsApp</a>
+  </div>
+</section>
+
+<!-- FLOATING WA -->
+<a href="https://wa.me/6283190342569?text=Assalamualaikum%2C%20saya%20ingin%20bertanya%20tentang%20Baitul%20Qur'an" class="float-wa" target="_blank" rel="noopener" aria-label="Chat WhatsApp">💬</a>
+
+<footer>
+  &copy; 2026 Baitul Qur'an. Belajar Al-Qur'an dan Ilmu Agama Islam, kapan saja, di mana saja — infaq seikhlasnya.
+</footer>
+
+<script>
+  function toggleFaq(button){
+    const item = button.parentElement;
+    const answer = item.querySelector('.faq-answer');
+    const isActive = item.classList.contains('active');
+
+    document.querySelectorAll('.faq-item').forEach(el=>{
+      el.classList.remove('active');
+      el.querySelector('.faq-answer').style.maxHeight = null;
+    });
+
+    if(!isActive){
+      item.classList.add('active');
+      answer.style.maxHeight = answer.scrollHeight + "px";
+    }
+  }
+</script>
+
+</body>
+</html>
